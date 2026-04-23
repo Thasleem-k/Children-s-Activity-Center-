@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KidJoy | Children's Activity Center - Music, Art & Sports</title>
+    <link rel="icon" href="../assets/images/favicon.ico">
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600;700&family=Varela+Round&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/dark-mode.css">
+    <link rel="stylesheet" href="../assets/css/rtl.css">
+</head>
+<body>
+<div id="vault-login-container">
+    <div class="login-modal">
+        <header class="login-header">
+            <h1>Welcome Back</h1>
+            <p>Sign in to your VaultEscape player portal.</p>
+        </header>
+
+        <div class="social-auth-grid">
+            <a href="https://accounts.google.com/signin" target="_blank" class="auth-btn">
+                <img src="https://www.google.com/favicon.ico" alt="Google"> Google
+            </a>
+            <a href="https://www.facebook.com/login" target="_blank" class="auth-btn">
+                <img src="https://www.facebook.com/favicon.ico" alt="Facebook"> Facebook
+            </a>
+            <a href="https://appleid.apple.com/auth/authorize" target="_blank" class="auth-btn">
+                <img src="https://www.apple.com/favicon.ico" alt="Apple"> Apple
+            </a>
+        </div>
+
+        <div class="form-divider">
+            <span>or continue with email</span>
+        </div>
+
+        <form class="email-auth-form">
+            <div class="input-group">
+                <label>Email Address</label>
+                <div class="input-wrapper">
+                    <span class="field-icon">✉</span>
+                    <input type="email" placeholder="your@email.com" required>
+                </div>
+            </div>
+
+            <div id="vault-login-refined">
+    <form class="email-auth-form">
+        <div class="input-group">
+            <label>Password</label>
+            <div class="input-wrapper">
+                <span class="field-icon">🔒</span>
+                <input type="password" placeholder="Enter your password" id="pass-field" required>
+                <span class="view-toggle" onclick="togglePass()"></span>
+            </div>
+        </div>
+
+       <div id="vault-auth-refinement">
+    <div class="auth-options-row">
+        
+        <div class="remember-me-group">
+            <input type="checkbox" id="remember-me-check">
+            <label for="remember-me-check">Remember me </label>
+        </div>
+
+        <div class="forgot-password-group">
+            <a href="#" class="gold-link">Forgot password?</a>
+        </div>
+
+    </div>
+</div>
+
+        <button type="submit" class="submit-login-btn">Sign In →</button>
+    </form>
+</div>
+
+        <footer class="login-footer">
+    <p>Don't have an account? <a href="sign up.html">Create one free</a></p>
+    <a href="home1.html" class="back-link">← Back to KidJoy.com</a>
+</footer>
+    </div>
+</div>
+
+<script>
+function togglePass() {
+    const x = document.getElementById("pass-field");
+    x.type = x.type === "password" ? "text" : "password";
+}
+</script>
+    </body>
+</html>

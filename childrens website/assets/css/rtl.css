@@ -1,0 +1,10 @@
+/* Optional: Style adjustments for RTL mode */
+[dir="rtl"] {
+    font-family: 'Arial', sans-serif; /* Some fonts look better in Arabic/Hebrew */
+}
+
+/* Ensure the button stays reachable or flips side */
+.icon-btn {
+    padding: 10px;
+    cursor: pointer;
+}
